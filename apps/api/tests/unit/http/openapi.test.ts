@@ -177,6 +177,12 @@ const CHANGED = [
 	["/seller/products", "get", "responses"],
 	["/seller/products/categories-in-use", "get", "responses"],
 	["/seller/products/{productId}", "get", "responses"],
+	// Delta 28: better-auth 1.7.29 documenta i parametri query che accettava già.
+	["/auth/api/callback/{id}", "get", "parameters"],
+	["/auth/api/callback/{id}", "post", "parameters"],
+	["/auth/api/get-session", "get", "parameters"],
+	["/auth/api/get-session", "post", "parameters"],
+	["/auth/api/reset-password", "post", "parameters"],
 ] as const;
 
 async function withDeltas(doc: Json): Promise<Json> {
@@ -280,7 +286,7 @@ describe("OpenAPI — moduli migrati contro la baseline", () => {
 
 	// U11: l'intero documento dell'app radice (better-auth, /health e /ready
 	// compresi), come lo confronta `tools/openapi-snapshot.ts`.
-	it("/openapi/json dell'app radice = baseline/openapi.json, salvo i delta 15, 25, 26 e 27", async () => {
+	it("/openapi/json dell'app radice = baseline/openapi.json, salvo i delta 15, 25, 26, 27 e 28", async () => {
 		const res = await app.request("/openapi/json");
 		expect(res.status).toBe(200);
 		const sortKeys = (v: unknown): unknown =>

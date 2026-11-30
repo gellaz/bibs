@@ -35,7 +35,7 @@
 		"@tanstack/react-start": "catalog:",
 		"@tanstack/react-table": "catalog:",
 		"@tanstack/router-plugin": "catalog:",
-		"barcode-detector": "3.2.3",
+		"barcode-detector": "3.2.5",
 		"better-auth": "catalog:",
 		"hono": "catalog:",
 		"leaflet": "catalog:",
@@ -46,7 +46,7 @@
 		"react-leaflet": "catalog:",
 		"tailwindcss": "catalog:",
 		"zod": "catalog:",
-		"zxing-wasm": "3.1.6"
+		"zxing-wasm": "3.1.8"
 	},
 	"devDependencies": {
 		"@inlang/paraglide-js": "catalog:",

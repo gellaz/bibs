@@ -37,7 +37,6 @@ Managed with [skills.sh](https://skills.sh) unless noted.
 | `shadcn`, `migrate-radix-to-base` | [shadcn/ui](https://ui.shadcn.com/docs/skills) |
 | `better-auth-best-practices`, `better-auth-security-best-practices`, `email-and-password-best-practices`, `organization-best-practices`, `two-factor-authentication-best-practices`, `create-auth` | [better-auth/skills](https://github.com/better-auth/skills) |
 | `impeccable` (own updater, `npx impeccable`) | [impeccable.style](https://impeccable.style) |
-| `design-taste-frontend` | [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) |
 | `emil-design-eng`, `animate`, `animation-performance`, `animation-vocabulary`, `apple-design`, `improve-animations`, `find-animation-opportunities`, `review-animations`, `mobile-native`, `break-ui`, `ask-sonner`, `pick-ui-library`, `prototype` | [emilkowalski/skill](https://github.com/emilkowalski/skill) |
 
 ## MCP servers

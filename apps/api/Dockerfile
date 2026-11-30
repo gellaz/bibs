@@ -1,4 +1,4 @@
-# syntax=docker/dockerfile:1.28
+# syntax=docker/dockerfile:1.29
 
 # ---------- Build stage ----------
 # Installs the API's workspace graph only (`--filter`: @bibs/api and the

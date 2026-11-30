@@ -33,11 +33,11 @@
 		"zod": "catalog:"
 	},
 	"devDependencies": {
-		"@hono/cli": "^1.0.0-rc.8",
+		"@hono/cli": "^1.0.0-rc.9",
 		"@types/pg": "catalog:",
-		"bun-types": "1.4.4",
+		"bun-types": "1.4.5",
 		"drizzle-kit": "^0.31.11",
-		"testcontainers": "^12.2.1"
+		"testcontainers": "^12.2.2"
 	},
 	"module": "src/index.ts",
 	"types": "src/types.ts",
