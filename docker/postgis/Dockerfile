@@ -5,11 +5,11 @@
 FROM docker.io/postgres:18-trixie
 
 LABEL maintainer="PostGIS Project - https://postgis.net" \
-  org.opencontainers.image.description="PostGIS 3.6.4+dfsg-2.pgdg13+1 spatial database extension with PostgreSQL 18 trixie" \
+  org.opencontainers.image.description="PostGIS 3.7.0+dfsg-1.pgdg13+2 spatial database extension with PostgreSQL 18 trixie" \
   org.opencontainers.image.source="https://github.com/postgis/docker-postgis"
 
 ENV POSTGIS_MAJOR=3
-ENV POSTGIS_VERSION=3.6.4+dfsg-2.pgdg13+1
+ENV POSTGIS_VERSION=3.7.0+dfsg-1.pgdg13+2
 
 RUN apt-get update \
   && apt-cache showpkg postgresql-$PG_MAJOR-postgis-$POSTGIS_MAJOR \
@@ -20,7 +20,7 @@ RUN apt-get update \
   \
   postgresql-$PG_MAJOR-postgis-$POSTGIS_MAJOR=$POSTGIS_VERSION \
   # Pinned like the library (upstream leaves it floating): unpinned, apt pulls
-  # the newest scripts (3.7.0) onto the 3.6.4 library and CREATE EXTENSION fails.
+  # the newest scripts onto an older library and CREATE EXTENSION fails.
   postgresql-$PG_MAJOR-postgis-$POSTGIS_MAJOR-scripts=$POSTGIS_VERSION \
   && rm -rf /var/lib/apt/lists/*
 
